@@ -1,0 +1,19 @@
+package com.portfolio.backend.model;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+
+public class Project {
+    private Long id;
+    private String title;
+    private String description;
+    private String techStack;      // e.g., "Spring Boot, PostgreSQL, React"
+    private String githubUrl;
+    private String liveUrl;
+    private boolean featured;
+}
